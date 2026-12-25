@@ -1,0 +1,311 @@
+variant,group,ema,bar_minutes,period,source,cost_multiple,trades,net_return,sharpe,profit_factor,expectancy
+A_no_target,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.48994,-1.9198,0.7805,-2.2372
+A_no_target,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5275,-0.48135,-1.3531,0.8378,-2.2813
+A_no_target,LARGE_CAPS,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,82242,-0.80624,-5.4078,0.7286,-4.0526
+A_target_4R,SPY,5,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,11943,-0.67884,-3.8565,0.6768,-1.421
+A_target_4R,QQQ,5,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,10928,-0.70111,-3.2241,0.689,-1.6039
+A_target_4R,LARGE_CAPS,5,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,160121,-0.97227,-14.1641,0.4877,-2.541
+A_target_4R,SPY,6,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,10871,-0.64738,-3.457,0.6922,-1.4888
+A_target_4R,QQQ,6,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,10054,-0.66953,-2.8557,0.7118,-1.6648
+A_target_4R,LARGE_CAPS,6,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,147403,-0.96324,-13.3657,0.512,-2.7303
+A_target_4R,SPY,7,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,10067,-0.63842,-3.3622,0.6988,-1.5854
+A_target_4R,QQQ,7,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,9366,-0.64118,-2.6434,0.7274,-1.7115
+A_target_4R,LARGE_CAPS,7,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,137891,-0.9545,-12.4882,0.5293,-2.8878
+A_target_4R,SPY,8,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,9477,-0.62707,-3.1324,0.7096,-1.6542
+A_target_4R,QQQ,8,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8803,-0.62891,-2.579,0.7357,-1.7861
+A_target_4R,LARGE_CAPS,8,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,130014,-0.94772,-12.094,0.5425,-3.0391
+A_target_4R,SPY,9,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,9025,-0.59458,-2.7972,0.7311,-1.647
+A_target_4R,QQQ,9,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8414,-0.61302,-2.3721,0.7529,-1.8214
+A_target_4R,LARGE_CAPS,9,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,123379,-0.94074,-11.5982,0.5549,-3.1761
+A_target_4R,SPY,10,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8629,-0.60182,-2.8335,0.7281,-1.7436
+A_target_4R,QQQ,10,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8075,-0.62237,-2.4622,0.7483,-1.9268
+A_target_4R,LARGE_CAPS,10,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,118339,-0.93576,-11.393,0.5605,-3.2919
+A_target_4R,SPY,11,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8392,-0.59254,-2.7198,0.734,-1.7652
+A_target_4R,QQQ,11,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7806,-0.63013,-2.5485,0.7487,-2.0181
+A_target_4R,LARGE_CAPS,11,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,114406,-0.92983,-10.9096,0.5709,-3.3811
+A_target_4R,SPY,12,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8099,-0.55472,-2.5061,0.7579,-1.7123
+A_target_4R,QQQ,12,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7587,-0.60429,-2.3178,0.7675,-1.9912
+A_target_4R,LARGE_CAPS,12,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,110700,-0.92286,-10.3342,0.5868,-3.4675
+A_target_4R,SPY,13,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7874,-0.53836,-2.3709,0.7659,-1.7093
+A_target_4R,QQQ,13,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7294,-0.55462,-2.0097,0.7958,-1.901
+A_target_4R,LARGE_CAPS,13,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,107952,-0.9146,-9.729,0.5997,-3.5206
+A_target_4R,SPY,14,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7537,-0.49774,-2.1537,0.7885,-1.651
+A_target_4R,QQQ,14,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7117,-0.48631,-1.6378,0.8296,-1.7083
+A_target_4R,LARGE_CAPS,14,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,105186,-0.90329,-9.0946,0.6193,-3.5645
+A_target_4R,SPY,15,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7298,-0.48854,-2.148,0.7863,-1.6735
+A_target_4R,QQQ,15,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6947,-0.46213,-1.4599,0.8414,-1.6631
+A_target_4R,LARGE_CAPS,15,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,102744,-0.89598,-8.8853,0.6265,-3.6167
+A_target_4R,SPY,16,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7113,-0.45461,-1.9296,0.8038,-1.5978
+A_target_4R,QQQ,16,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6759,-0.52194,-1.7552,0.8104,-1.9305
+A_target_4R,LARGE_CAPS,16,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,100419,-0.88739,-8.2991,0.6427,-3.6657
+A_target_4R,SPY,17,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6877,-0.45629,-1.9123,0.8026,-1.6587
+A_target_4R,QQQ,17,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6526,-0.4403,-1.3624,0.848,-1.6867
+A_target_4R,LARGE_CAPS,17,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,98006,-0.87475,-7.7949,0.6551,-3.6983
+A_target_4R,SPY,18,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6708,-0.48518,-2.0994,0.7826,-1.8082
+A_target_4R,QQQ,18,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6391,-0.49637,-1.6084,0.8195,-1.9417
+A_target_4R,LARGE_CAPS,18,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,95844,-0.87538,-7.8637,0.6569,-3.7874
+A_target_4R,SPY,19,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6548,-0.49199,-2.1336,0.7809,-1.8784
+A_target_4R,QQQ,19,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6160,-0.49105,-1.5676,0.8215,-1.9929
+A_target_4R,LARGE_CAPS,19,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,93900,-0.86861,-7.5491,0.6638,-3.8344
+A_target_4R,SPY,20,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6382,-0.4984,-2.1768,0.7743,-1.9523
+A_target_4R,QQQ,20,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6047,-0.52901,-1.7669,0.8051,-2.1871
+A_target_4R,LARGE_CAPS,20,1,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,92353,-0.86054,-7.1568,0.6723,-3.8586
+A_target_4R,SPY,5,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8654,-0.61234,-2.8386,0.7401,-1.769
+A_target_4R,QQQ,5,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7998,-0.57597,-2.0147,0.7814,-1.8003
+A_target_4R,LARGE_CAPS,5,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,118587,-0.92977,-10.5528,0.5894,-3.2626
+A_target_4R,SPY,6,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,8102,-0.56643,-2.5644,0.7642,-1.7478
+A_target_4R,QQQ,6,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7508,-0.56845,-1.9183,0.7877,-1.8928
+A_target_4R,LARGE_CAPS,6,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,111193,-0.91404,-9.789,0.6105,-3.4145
+A_target_4R,SPY,7,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7539,-0.50804,-2.1464,0.793,-1.6847
+A_target_4R,QQQ,7,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7069,-0.50786,-1.6135,0.8211,-1.7961
+A_target_4R,LARGE_CAPS,7,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,105296,-0.89628,-8.8142,0.6363,-3.5306
+A_target_4R,SPY,8,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7092,-0.45506,-1.8132,0.8181,-1.6041
+A_target_4R,QQQ,8,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6653,-0.46174,-1.3821,0.8435,-1.7351
+A_target_4R,LARGE_CAPS,8,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,100317,-0.87767,-7.7801,0.6564,-3.6225
+A_target_4R,SPY,9,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6746,-0.45667,-1.8018,0.8121,-1.6924
+A_target_4R,QQQ,9,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6357,-0.5219,-1.6881,0.8096,-2.0524
+A_target_4R,LARGE_CAPS,9,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,96459,-0.86654,-7.3626,0.6729,-3.723
+A_target_4R,SPY,10,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6386,-0.48041,-1.8734,0.7936,-1.8807
+A_target_4R,QQQ,10,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5999,-0.4954,-1.5692,0.8246,-2.0645
+A_target_4R,LARGE_CAPS,10,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,92917,-0.85541,-6.7902,0.6841,-3.8116
+A_target_4R,SPY,11,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6093,-0.47691,-1.8978,0.7901,-1.9568
+A_target_4R,QQQ,11,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5755,-0.50562,-1.564,0.822,-2.1964
+A_target_4R,LARGE_CAPS,11,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,89814,-0.834,-6.1314,0.7031,-3.8386
+A_target_4R,SPY,12,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5761,-0.42971,-1.6255,0.8166,-1.8647
+A_target_4R,QQQ,12,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5540,-0.47777,-1.4309,0.8384,-2.156
+A_target_4R,LARGE_CAPS,12,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,86462,-0.81784,-5.7787,0.7127,-3.9073
+A_target_4R,SPY,13,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5554,-0.4376,-1.6303,0.8078,-1.9698
+A_target_4R,QQQ,13,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5303,-0.42107,-1.2008,0.8603,-1.9851
+A_target_4R,LARGE_CAPS,13,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,83366,-0.8111,-5.6807,0.7189,-4.0197
+A_target_4R,SPY,14,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5346,-0.41255,-1.4682,0.8242,-1.9293
+A_target_4R,QQQ,14,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5093,-0.42308,-1.1966,0.8586,-2.0768
+A_target_4R,LARGE_CAPS,14,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,80397,-0.80897,-5.6912,0.7214,-4.1611
+A_target_4R,SPY,15,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5175,-0.37701,-1.3072,0.8429,-1.8213
+A_target_4R,QQQ,15,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4904,-0.40628,-1.128,0.8703,-2.0712
+A_target_4R,LARGE_CAPS,15,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,77695,-0.7927,-5.323,0.7329,-4.2176
+A_target_4R,SPY,16,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4972,-0.34983,-1.2331,0.8504,-1.759
+A_target_4R,QQQ,16,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4784,-0.41926,-1.1279,0.866,-2.191
+A_target_4R,LARGE_CAPS,16,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,75068,-0.78202,-5.1394,0.7417,-4.3114
+A_target_4R,SPY,17,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4830,-0.29162,-0.9823,0.8821,-1.5094
+A_target_4R,QQQ,17,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4623,-0.38336,-1.0025,0.88,-2.0731
+A_target_4R,LARGE_CAPS,17,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,72717,-0.77094,-4.9399,0.7464,-4.3821
+A_target_4R,SPY,18,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4657,-0.32708,-1.1333,0.8656,-1.7559
+A_target_4R,QQQ,18,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4474,-0.3808,-1.0098,0.8804,-2.1279
+A_target_4R,LARGE_CAPS,18,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,70582,-0.75271,-4.6126,0.7572,-4.4067
+A_target_4R,SPY,19,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4522,-0.36884,-1.3425,0.8408,-2.0391
+A_target_4R,QQQ,19,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4385,-0.39102,-1.0486,0.8744,-2.2293
+A_target_4R,LARGE_CAPS,19,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,68506,-0.75345,-4.6404,0.756,-4.5488
+A_target_4R,SPY,20,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4387,-0.33152,-1.1713,0.8558,-1.8892
+A_target_4R,QQQ,20,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4250,-0.40101,-1.0811,0.8661,-2.3589
+A_target_4R,LARGE_CAPS,20,2,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,66580,-0.72842,-4.266,0.7688,-4.5226
+A_target_4R,SPY,5,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7449,-0.53189,-2.1479,0.7958,-1.7851
+A_target_4R,QQQ,5,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,7031,-0.50978,-1.5784,0.8368,-1.8126
+A_target_4R,LARGE_CAPS,5,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,105639,-0.87849,-7.6045,0.6728,-3.447
+A_target_4R,SPY,6,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6797,-0.52699,-2.1513,0.784,-1.9383
+A_target_4R,QQQ,6,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6460,-0.52421,-1.6212,0.8231,-2.0287
+A_target_4R,LARGE_CAPS,6,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,99449,-0.86789,-7.1211,0.681,-3.614
+A_target_4R,SPY,7,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,6275,-0.47368,-1.8254,0.8091,-1.8872
+A_target_4R,QQQ,7,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5954,-0.50598,-1.564,0.8246,-2.1245
+A_target_4R,LARGE_CAPS,7,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,92897,-0.84433,-6.4002,0.7011,-3.7608
+A_target_4R,SPY,8,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5873,-0.44098,-1.6381,0.8201,-1.8771
+A_target_4R,QQQ,8,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5590,-0.47985,-1.4325,0.8358,-2.146
+A_target_4R,LARGE_CAPS,8,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,87215,-0.81016,-5.5012,0.7264,-3.8328
+A_target_4R,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.44947,-1.6921,0.8082,-2.0524
+A_target_4R,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5278,-0.46333,-1.2993,0.8511,-2.1946
+A_target_4R,LARGE_CAPS,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,82253,-0.78983,-5.1956,0.741,-3.9663
+A_target_4R,SPY,10,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5168,-0.41727,-1.5111,0.825,-2.0185
+A_target_4R,QQQ,10,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5006,-0.36412,-0.9353,0.8883,-1.8184
+A_target_4R,LARGE_CAPS,10,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,77797,-0.76703,-4.8301,0.7536,-4.0697
+A_target_4R,SPY,11,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4915,-0.40384,-1.4165,0.8309,-2.0541
+A_target_4R,QQQ,11,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4769,-0.36269,-0.9156,0.8908,-1.9013
+A_target_4R,LARGE_CAPS,11,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,74031,-0.75819,-4.7611,0.7565,-4.2286
+A_target_4R,SPY,12,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4687,-0.3821,-1.2994,0.8436,-2.0381
+A_target_4R,QQQ,12,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4524,-0.38835,-0.9927,0.8819,-2.1461
+A_target_4R,LARGE_CAPS,12,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,70558,-0.73785,-4.4242,0.7667,-4.3172
+A_target_4R,SPY,13,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4467,-0.34516,-1.1452,0.8561,-1.9317
+A_target_4R,QQQ,13,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4347,-0.42435,-1.0962,0.8685,-2.4405
+A_target_4R,LARGE_CAPS,13,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,67470,-0.71138,-4.0854,0.7766,-4.3504
+A_target_4R,SPY,14,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4274,-0.31941,-1.0334,0.865,-1.8683
+A_target_4R,QQQ,14,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4142,-0.38603,-0.9723,0.8743,-2.33
+A_target_4R,LARGE_CAPS,14,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,64928,-0.72446,-4.2847,0.7665,-4.6101
+A_target_4R,SPY,15,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4072,-0.31056,-0.9961,0.8692,-1.9067
+A_target_4R,QQQ,15,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3973,-0.30626,-0.7019,0.9029,-1.9271
+A_target_4R,LARGE_CAPS,15,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,62511,-0.70881,-4.0829,0.7741,-4.6866
+A_target_4R,SPY,16,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3903,-0.26981,-0.8476,0.8851,-1.7282
+A_target_4R,QQQ,16,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3860,-0.29603,-0.6765,0.9067,-1.9173
+A_target_4R,LARGE_CAPS,16,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,60397,-0.68859,-3.836,0.7824,-4.7128
+A_target_4R,SPY,17,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3743,-0.26956,-0.8535,0.8809,-1.8004
+A_target_4R,QQQ,17,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3738,-0.27039,-0.6131,0.9133,-1.8084
+A_target_4R,LARGE_CAPS,17,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,58450,-0.66718,-3.5904,0.7901,-4.7113
+A_target_4R,SPY,18,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3611,-0.23404,-0.7295,0.8959,-1.6203
+A_target_4R,QQQ,18,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3603,-0.19289,-0.4138,0.9374,-1.3384
+A_target_4R,LARGE_CAPS,18,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,56618,-0.64991,-3.4322,0.7958,-4.7352
+A_target_4R,SPY,19,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3513,-0.26077,-0.824,0.8801,-1.8558
+A_target_4R,QQQ,19,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3461,-0.1387,-0.2789,0.9546,-1.0019
+A_target_4R,LARGE_CAPS,19,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,54921,-0.6374,-3.3138,0.7988,-4.7888
+A_target_4R,SPY,20,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3434,-0.28438,-0.9361,0.8658,-2.0703
+A_target_4R,QQQ,20,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3339,-0.14182,-0.2878,0.953,-1.0618
+A_target_4R,LARGE_CAPS,20,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,53499,-0.63901,-3.3228,0.7958,-4.9283
+A_target_4R,SPY,5,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5759,-0.52453,-2.0162,0.782,-2.277
+A_target_4R,QQQ,5,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5400,-0.47693,-1.3287,0.8493,-2.208
+A_target_4R,LARGE_CAPS,5,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,86060,-0.79375,-5.2894,0.7389,-3.8055
+A_target_4R,SPY,6,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5192,-0.48729,-1.7318,0.7982,-2.3463
+A_target_4R,QQQ,6,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4942,-0.43612,-1.1382,0.8637,-2.2062
+A_target_4R,LARGE_CAPS,6,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,78420,-0.76017,-4.8585,0.7568,-3.999
+A_target_4R,SPY,7,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4748,-0.37197,-1.2006,0.8534,-1.9586
+A_target_4R,QQQ,7,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4616,-0.39294,-0.9599,0.8768,-2.1282
+A_target_4R,LARGE_CAPS,7,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,72177,-0.72679,-4.4455,0.7672,-4.1413
+A_target_4R,SPY,8,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4397,-0.29568,-0.8759,0.8822,-1.6811
+A_target_4R,QQQ,8,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4250,-0.39011,-0.9703,0.8718,-2.2948
+A_target_4R,LARGE_CAPS,8,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,67193,-0.72596,-4.5257,0.7664,-4.4604
+A_target_4R,SPY,9,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4102,-0.26214,-0.7525,0.8949,-1.5977
+A_target_4R,QQQ,9,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3985,-0.34011,-0.8107,0.8875,-2.1337
+A_target_4R,LARGE_CAPS,9,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,62876,-0.68869,-3.9893,0.782,-4.5212
+A_target_4R,SPY,10,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3807,-0.20084,-0.5579,0.9171,-1.3189
+A_target_4R,QQQ,10,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3784,-0.26857,-0.6088,0.9123,-1.7744
+A_target_4R,LARGE_CAPS,10,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,59525,-0.65103,-3.5516,0.7971,-4.5091
+A_target_4R,SPY,11,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3577,-0.17057,-0.4669,0.9297,-1.1921
+A_target_4R,QQQ,11,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3547,-0.26523,-0.598,0.9117,-1.8694
+A_target_4R,LARGE_CAPS,11,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,56361,-0.62312,-3.3286,0.806,-4.5568
+A_target_4R,SPY,12,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3447,-0.16159,-0.4422,0.9311,-1.172
+A_target_4R,QQQ,12,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3373,-0.21771,-0.4725,0.9267,-1.6136
+A_target_4R,LARGE_CAPS,12,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,53818,-0.60638,-3.1557,0.8096,-4.6459
+A_target_4R,SPY,13,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3295,-0.16088,-0.4417,0.9309,-1.2206
+A_target_4R,QQQ,13,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3164,-0.15453,-0.3228,0.9487,-1.221
+A_target_4R,LARGE_CAPS,13,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,51530,-0.57937,-3.0023,0.8165,-4.6278
+A_target_4R,SPY,14,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3177,-0.11363,-0.2941,0.9514,-0.8942
+A_target_4R,QQQ,14,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3060,-0.10129,-0.1886,0.9666,-0.8276
+A_target_4R,LARGE_CAPS,14,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,49711,-0.5611,-2.8883,0.8219,-4.6438
+A_target_4R,SPY,15,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3028,-0.13803,-0.375,0.9384,-1.1396
+A_target_4R,QQQ,15,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2982,-0.19236,-0.4114,0.933,-1.6127
+A_target_4R,LARGE_CAPS,15,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,47775,-0.53067,-2.6526,0.8316,-4.5651
+A_target_4R,SPY,16,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2891,-0.12222,-0.3158,0.9461,-1.0569
+A_target_4R,QQQ,16,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2892,-0.21546,-0.4705,0.9214,-1.8625
+A_target_4R,LARGE_CAPS,16,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,45938,-0.51459,-2.5801,0.8351,-4.6059
+A_target_4R,SPY,17,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2797,-0.19569,-0.5461,0.9093,-1.7491
+A_target_4R,QQQ,17,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2810,-0.17929,-0.3887,0.9319,-1.5951
+A_target_4R,LARGE_CAPS,17,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,44456,-0.5109,-2.5682,0.8332,-4.7181
+A_target_4R,SPY,18,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2702,-0.18923,-0.5385,0.9113,-1.7509
+A_target_4R,QQQ,18,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2694,-0.22264,-0.505,0.9108,-2.0661
+A_target_4R,LARGE_CAPS,18,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,43118,-0.5119,-2.5986,0.8291,-4.8677
+A_target_4R,SPY,19,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2604,-0.14246,-0.3849,0.9321,-1.3677
+A_target_4R,QQQ,19,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2606,-0.20884,-0.4575,0.9141,-2.0034
+A_target_4R,LARGE_CAPS,19,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,41701,-0.48796,-2.4349,0.8367,-4.7955
+A_target_4R,SPY,20,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2519,-0.20334,-0.5883,0.8963,-2.018
+A_target_4R,QQQ,20,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2510,-0.16441,-0.352,0.933,-1.6376
+A_target_4R,LARGE_CAPS,20,5,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,40496,-0.46754,-2.2798,0.8443,-4.7268
+B_k0.1_n3,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2173,-0.23754,-1.2387,0.7888,-2.7329
+B_k0.1_n3,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2050,-0.15511,-0.5168,0.8991,-1.8916
+B_k0.1_n3,LARGE_CAPS,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,32846,-0.52188,-4.8899,0.7298,-6.531
+A_target_4R,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2248,-0.10098,-0.7332,0.9129,-1.123
+A_target_4R,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2232,-0.13192,-0.7385,0.9163,-1.4776
+A_target_4R,LARGE_CAPS,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,34056,-0.38799,-4.0773,0.8367,-4.5571
+B_k0.1_n3,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,897,0.01245,0.1494,1.0255,0.3471
+B_k0.1_n3,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,878,-0.10935,-0.9265,0.8381,-3.1137
+B_k0.1_n3,LARGE_CAPS,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,13888,-0.17523,-2.8068,0.85,-5.047
+A_reversed_control,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5127,-0.4128,-3.2009,0.6594,-2.0129
+A_reversed_control,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4946,-0.54741,-3.8101,0.5798,-2.7669
+A_target_4R,SPY,9,15,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2111,0.12477,0.3325,1.0592,1.4776
+A_target_4R,SPY,9,30,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,1157,0.05734,0.2475,1.0591,1.239
+A_target_4R,SPY,9,60,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,261,0.02342,0.2377,1.1127,2.2436
+A_swing_4R,SPY,9,240,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,220,-0.08315,-0.3585,0.8064,-9.4491
+A_swing_4R,SPY,9,390,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,121,-0.01725,-0.0873,0.9318,-3.5642
+A_swing_4R,SPY,9,1950,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,17,-0.01777,-0.2633,0.5896,-26.136
+A_target_4R,QQQ,9,15,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2119,-0.01621,-0.0092,0.9928,-0.1913
+A_target_4R,QQQ,9,30,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,1172,-0.12891,-0.4825,0.8846,-2.7497
+A_target_4R,QQQ,9,60,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,261,-0.00954,-0.0772,0.959,-0.9135
+A_swing_4R,QQQ,9,240,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,212,0.13267,0.5093,1.3101,15.6456
+A_swing_4R,QQQ,9,390,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,115,-0.02685,-0.1435,0.8858,-5.8377
+A_swing_4R,QQQ,9,1950,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,13,0.00761,0.1276,1.2843,14.638
+A_target_4R,LARGE_CAPS,9,15,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,33753,-0.33377,-1.8365,0.8618,-4.0308
+A_target_4R,LARGE_CAPS,9,30,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,18771,-0.16854,-1.5611,0.8613,-3.6197
+A_target_4R,LARGE_CAPS,9,60,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,4216,-0.02741,-0.9482,0.876,-2.6272
+A_swing_4R,LARGE_CAPS,9,240,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,3634,0.022,0.2284,1.0532,2.5016
+A_swing_4R,LARGE_CAPS,9,390,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,1931,-0.02068,-0.283,0.9151,-4.3664
+A_swing_4R,LARGE_CAPS,9,1950,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,232,0.01491,0.6157,1.5533,26.0348
+OPT_0d_EMA stop only,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-4.01622,-4.4942,0.5359,-18.3289
+OPT_0d_EMA stop; -20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5493,-3.42941,-6.1221,0.5296,-15.6081
+OPT_0d_EMA stop; trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5501,-3.46798,-6.9982,0.4537,-15.7607
+OPT_0d_EMA stop; trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5501,-3.66468,-7.0216,0.4228,-16.6546
+OPT_0d_-20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5162,-4.16277,-6.3321,0.5443,-20.1606
+OPT_0d_Trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5267,-3.64776,-7.184,0.4465,-17.3142
+OPT_0d_Trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5267,-3.84324,-7.1743,0.4169,-18.2421
+OPT_0d_EMA stop only,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-3.76688,-3.5831,0.5909,-17.8525
+OPT_0d_EMA stop; -20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5283,-3.94781,-6.3425,0.498,-18.6817
+OPT_0d_EMA stop; trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5300,-3.90515,-7.1009,0.4287,-18.4205
+OPT_0d_EMA stop; trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5298,-4.08238,-7.147,0.4026,-19.2638
+OPT_0d_-20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5070,-4.28201,-6.0986,0.5379,-21.1145
+OPT_0d_Trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5141,-3.8962,-7.0387,0.4374,-18.9467
+OPT_0d_Trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5139,-4.0179,-6.5589,0.4197,-19.5461
+OPT_1d_EMA stop only,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-1.58516,-4.2779,0.6013,-7.2342
+OPT_1d_EMA stop; -20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-1.5127,-4.4221,0.6174,-6.9035
+OPT_1d_EMA stop; trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5482,-1.49737,-4.4995,0.6078,-6.8286
+OPT_1d_EMA stop; trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5482,-1.57896,-4.534,0.5864,-7.2006
+OPT_1d_-20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,3990,-1.86469,-3.6035,0.6887,-11.6835
+OPT_1d_Trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,4513,-1.70698,-4.15,0.6312,-9.4559
+OPT_1d_Trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,4513,-1.8847,-4.3552,0.5928,-10.4404
+OPT_1d_EMA stop only,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-1.46402,-3.3264,0.66,-6.9385
+OPT_1d_EMA stop; -20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5281,-1.52582,-3.9275,0.6475,-7.2232
+OPT_1d_EMA stop; trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5284,-1.62281,-4.3852,0.6119,-7.6779
+OPT_1d_EMA stop; trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5281,-1.72903,-4.4674,0.5862,-8.1851
+OPT_1d_-20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,4122,-1.67857,-3.0181,0.7305,-10.1805
+OPT_1d_Trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,4539,-1.72933,-3.9515,0.641,-9.5249
+OPT_1d_Trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,4537,-1.85715,-3.8267,0.6142,-10.2334
+OPT_7d_EMA stop only,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.85303,-4.5596,0.5902,-3.893
+OPT_7d_EMA stop; -20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.84608,-4.4989,0.5959,-3.8612
+OPT_7d_EMA stop; trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.86704,-4.6739,0.5852,-3.9569
+OPT_7d_EMA stop; trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.87691,-4.7054,0.5805,-4.002
+OPT_7d_-20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2333,-0.53536,-1.7028,0.7911,-5.7368
+OPT_7d_Trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2978,-0.63349,-2.1326,0.7573,-5.3181
+OPT_7d_Trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2978,-0.70288,-2.341,0.7307,-5.9006
+OPT_7d_EMA stop only,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.80144,-3.6638,0.6439,-3.7983
+OPT_7d_EMA stop; -20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5277,-0.79349,-3.728,0.6477,-3.7592
+OPT_7d_EMA stop; trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5277,-0.81229,-3.8622,0.6378,-3.8483
+OPT_7d_EMA stop; trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.82732,-3.8691,0.6307,-3.9209
+OPT_7d_-20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2430,-0.48828,-1.4289,0.824,-5.0235
+OPT_7d_Trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,3187,-0.57232,-1.7988,0.795,-4.4895
+OPT_7d_Trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,3185,-0.58402,-1.7608,0.7906,-4.5841
+OPT_14d_EMA stop only,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.70496,-5.2671,0.5459,-3.2172
+OPT_14d_EMA stop; -20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.69999,-5.1447,0.5504,-3.1946
+OPT_14d_EMA stop; trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.70429,-5.1733,0.5479,-3.2142
+OPT_14d_EMA stop; trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.71174,-5.2884,0.5431,-3.2482
+OPT_14d_-20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2016,-0.35351,-1.489,0.7955,-4.3838
+OPT_14d_Trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2321,-0.3675,-1.6052,0.7916,-3.9585
+OPT_14d_Trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2321,-0.37923,-1.6235,0.785,-4.0848
+OPT_14d_EMA stop only,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.65252,-4.2285,0.6058,-3.0925
+OPT_14d_EMA stop; -20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5276,-0.6492,-4.2499,0.6079,-3.0762
+OPT_14d_EMA stop; trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5276,-0.64991,-4.2626,0.6071,-3.0796
+OPT_14d_EMA stop; trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.65142,-4.2241,0.6061,-3.0873
+OPT_14d_-20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2044,-0.25527,-0.9854,0.8627,-3.1221
+OPT_14d_Trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2463,-0.39572,-1.5991,0.798,-4.0166
+OPT_14d_Trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,2462,-0.41984,-1.6857,0.7855,-4.2632
+OPT_30d_EMA stop only,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.63337,-6.7864,0.4556,-2.8905
+OPT_30d_EMA stop; -20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.63149,-6.632,0.4584,-2.882
+OPT_30d_EMA stop; trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.63028,-6.6213,0.4592,-2.8764
+OPT_30d_EMA stop; trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5478,-0.63501,-6.788,0.4551,-2.898
+OPT_30d_-20% / +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1844,-0.26772,-1.5946,0.7685,-3.6296
+OPT_30d_Trailing 20%; +50%,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1931,-0.30345,-1.856,0.7401,-3.9286
+OPT_30d_Trailing 20%; no target,SPY,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1931,-0.30067,-1.8123,0.7425,-3.8927
+OPT_30d_EMA stop only,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.56427,-5.3774,0.5297,-2.6743
+OPT_30d_EMA stop; -20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.56437,-5.3856,0.5298,-2.6747
+OPT_30d_EMA stop; trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.56279,-5.3735,0.5303,-2.6672
+OPT_30d_EMA stop; trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,5275,-0.56312,-5.3682,0.53,-2.6688
+OPT_30d_-20% / +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1871,-0.23371,-1.2542,0.8147,-3.1228
+OPT_30d_Trailing 20%; +50%,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1965,-0.24242,-1.3464,0.8063,-3.0842
+OPT_30d_Trailing 20%; no target,QQQ,9,3,2016-01-04..2023-09-06,"MODELLED option prices (Black-Scholes, Cboe VIX/VIX9D/VXN) on Alpaca SIP 1-minute shares",1,1965,-0.25496,-1.4224,0.7963,-3.2438
+A_target_4R_50k_risk1%_cap1x,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.45988,-1.6769,0.8066,-4.1998
+A_target_4R_50k_risk1%_cap4x,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.91196,-1.8512,0.739,-8.3284
+A_target_4R_50k_risk2%_cap1x,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.4611,-1.6718,0.8063,-4.2109
+A_target_4R_50k_risk2%_cap4x,SPY,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5475,-0.91838,-1.7066,0.7514,-8.387
+A_target_4R_50k_risk1%_cap1x,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2248,-0.11565,-0.8339,0.9014,-2.5722
+A_target_4R_50k_risk1%_cap4x,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2248,-0.37057,-0.7566,0.8978,-8.2422
+A_target_4R_50k_risk2%_cap1x,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2248,-0.12257,-0.8726,0.8957,-2.7262
+A_target_4R_50k_risk2%_cap4x,SPY,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2248,-0.37558,-0.7414,0.8977,-8.3537
+A_target_4R_50k_risk1%_cap1x,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5278,-0.47836,-1.3072,0.8483,-4.5316
+A_target_4R_50k_risk1%_cap4x,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5278,-0.92436,-1.5423,0.7863,-8.7568
+A_target_4R_50k_risk2%_cap1x,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5278,-0.47419,-1.2836,0.8503,-4.4921
+A_target_4R_50k_risk2%_cap4x,QQQ,9,3,2016-01-04..2023-09-06,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,5278,-0.9313,-1.308,0.8095,-8.8225
+A_target_4R_50k_risk1%_cap1x,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2232,-0.14704,-0.8227,0.9077,-3.2939
+A_target_4R_50k_risk1%_cap4x,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2232,-0.43614,-0.7621,0.9099,-9.7703
+A_target_4R_50k_risk2%_cap1x,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2232,-0.15311,-0.8552,0.9039,-3.4298
+A_target_4R_50k_risk2%_cap4x,QQQ,9,3,2023-09-07..2026-12-24,"Alpaca SIP (all US exchanges), 1-minute, unadjusted prices",1,2232,-0.47258,-0.7492,0.9057,-10.5864

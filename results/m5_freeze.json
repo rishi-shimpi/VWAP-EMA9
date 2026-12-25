@@ -1,0 +1,127 @@
+{
+ "frozen_at": "2026-12-25T14:39:38+00:00",
+ "verdict": "Variant A decides. Variant B is shown for information only.",
+ "left_out": "GOOGL, AVGO and NOW, plus any symbol that fails the same data check on the locked period.",
+ "checks": {
+  "random_runs": 1000,
+  "random_window_sessions": 60,
+  "bootstrap_resamples": 5000,
+  "bootstrap_block_sessions": 10,
+  "warm_up_sessions": 40
+ },
+ "config": {
+  "universe": {
+   "etfs": [
+    "SPY",
+    "QQQ"
+   ],
+   "large_caps": [
+    "NVDA",
+    "TSLA",
+    "AAPL",
+    "AMZN",
+    "MSFT",
+    "INTC",
+    "MU",
+    "META",
+    "AMD",
+    "NFLX",
+    "GOOGL",
+    "ORCL",
+    "AVGO",
+    "TSM",
+    "PLTR",
+    "MRVL",
+    "NOW",
+    "QCOM",
+    "CRM",
+    "PG"
+   ],
+   "listed_from": {
+    "PLTR": "2020-10-01"
+   }
+  },
+  "verdict_groups": {
+   "SPY": [
+    "SPY"
+   ],
+   "QQQ": [
+    "QQQ"
+   ],
+   "LARGE_CAPS": "large_caps"
+  },
+  "period": {
+   "start": "2016-01-04",
+   "in_sample_end": "2023-09-06",
+   "out_of_sample_start": "2023-09-07",
+   "end": "2026-12-24"
+  },
+  "data": {
+   "provider": "alpaca",
+   "seed": 20261225
+  },
+  "bars": {
+   "minutes": 3
+  },
+  "indicators": {
+   "ema_length": 9,
+   "ema_reset_daily": false,
+   "atr_length": 14
+  },
+  "entry": {
+   "no_entry_first_minutes": 15,
+   "no_entry_last_minutes": 30,
+   "anticipated": {
+    "k": 0.1,
+    "n": 3,
+    "max_bars_to_cross": 5
+   }
+  },
+  "exit": {
+   "flat_minutes_before_close": 3,
+   "take_profit_r": 4.0
+  },
+  "options": {
+   "take_profit": 1.0,
+   "contract_fee_per_side": 0.0,
+   "pass_through_fee_per_contract": 0.045
+  },
+  "account": {
+   "starting_capital": 25000,
+   "risk_fraction": 0.005,
+   "risk_atr_multiple": 1.5,
+   "max_notional_multiple": 1.0
+  },
+  "costs": {
+   "commission_per_share": 0.0,
+   "sell_fee_bps": 0.3,
+   "slippage_per_share_per_side": 0.01,
+   "stock_slippage_floor_bps": 1.0
+  },
+  "decision_rule": {
+   "min_expectancy_ci_lower": 0.0,
+   "min_profit_factor": 1.2,
+   "min_random_entry_percentile": 95,
+   "profitable_at_cost_multiple": 2.0,
+   "min_trades": 100
+  }
+ },
+ "files": {
+  "config/default.yaml": "e3e598268a9e7a3ab7804601bd59d742822b598642afe163cb05203a56d16675",
+  "scripts/run_in_sample.py": "f564accdeb14e8a830abeeb8f580b446c2ddff264a7630e501e0f2e01a4650d8",
+  "scripts/run_milestone4.py": "26c1cb678591c4a116bc46e39eb143a11130b2dbb0dbb2891f137eb6e1f60a47",
+  "scripts/run_milestone5.py": "615c765cba290851eb7a8eed226c7af3b0e7a215b1d0e195c548e64b7b3d2f13",
+  "src/vwap_ema9/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/vwap_ema9/alpaca.py": "9094e0fe85f65c3eb8af7f0027245d6065b1535354a9a391ce5b0ac0f14ffe86",
+  "src/vwap_ema9/config.py": "6f93468d0c640b039b1d6ee1c5c795923db5e0d6e531af088144b4e608c4541a",
+  "src/vwap_ema9/costs.py": "923d7b1582211173e3a0ad05cff4635bd072205a874a19383f310bf3a27bd335",
+  "src/vwap_ema9/data.py": "712cc1ec17808de2df7537baf9f33c3aca5f2a294a9dd0abfa02113591925925",
+  "src/vwap_ema9/engine.py": "3f8b9c03c3606329f318dde1d9e0d840c89874d8949db13c1146dc6ad56af639",
+  "src/vwap_ema9/freeze.py": "0efdac2cc35e4c2bd8745673a5590220fc3c7ecce8c3a8ad0e711ce9ae7b5bf5",
+  "src/vwap_ema9/indicators.py": "25d116e2730eb079754b695c4c00292e879e03df211c30367d7c36dfd8ae7eb6",
+  "src/vwap_ema9/metrics.py": "7ec064da0ecfca1c10ba0e248b280c3faa295625a4fdc5abd217c6e9c9672b44",
+  "src/vwap_ema9/quality.py": "ab304b3c83240ecee1d936a3685f56931aad316e3d40ce60d7dfaf84f9170840",
+  "src/vwap_ema9/robustness.py": "b14595005ab05f816f2c46357bc0ac866d2025fbfd7745f5696d749ebf4654bd",
+  "src/vwap_ema9/signals.py": "32aea3ded0312d4c11ccc32b5a907060508eec461eb15a8275199ae0d68d8547"
+ }
+}

@@ -1,0 +1,83 @@
+# Values come from BRIEF.md. Lines marked CHOICE fill a gap the brief left open.
+universe:
+  etfs: [SPY, QQQ]
+  # User's choice: a tech-centred list with busy options markets, plus PG.
+  # Rule: highest average daily options volume in 2026 to 28 Aug, among large tech
+  # companies (incl. Amazon, Netflix, Tesla) listed without a break since January 2016.
+  # Source: https://www.macroption.com/stock-options-volume/
+  # User's changes to the rule: PLTR added although it listed in 2020, BABA removed.
+  # Skipped by the rule: others listed later, SMCI (delisted 2018-2020),
+  # MSTR (mainly a bitcoin holding), GOOG (duplicate of GOOGL), NOK (very low price).
+  # HINDSIGHT: picked using 2026 information. Say so on every result for this group.
+  # Tickers are today's: META traded as FB until 2022.
+  large_caps: [NVDA, TSLA, AAPL, AMZN, MSFT, INTC, MU, META, AMD, NFLX,
+               GOOGL, ORCL, AVGO, TSM, PLTR, MRVL, NOW, QCOM, CRM, PG]
+  # Stocks that started trading after period.start.
+  listed_from:
+    PLTR: "2020-10-01"       # first full day; it opened mid-session on 30 September
+
+# Each group gets one pass or fail. Per-stock results are for information only.
+verdict_groups:
+  SPY: [SPY]
+  QQQ: [QQQ]
+  LARGE_CAPS: large_caps
+
+period:                      # first 70% and last 30% of NYSE sessions
+  start: "2016-01-04"
+  in_sample_end: "2023-09-06"
+  out_of_sample_start: "2023-09-07"   # LOCKED until milestone 5
+  end: "2026-12-24"
+
+data:
+  provider: alpaca           # or synthetic
+  seed: 20261225
+
+bars:
+  minutes: 3
+
+indicators:
+  ema_length: 9
+  ema_reset_daily: false
+  atr_length: 14             # CHOICE: Wilder smoothing, overnight gap excluded from true range
+
+entry:
+  # Measured from the session's own open and close, so half days work too.
+  # On a normal day this is 09:45 to 15:30 ET, applied to the fill time.
+  no_entry_first_minutes: 15
+  no_entry_last_minutes: 30
+  anticipated:               # variant B, milestone 4
+    k: 0.10
+    n: 3
+    max_bars_to_cross: 5
+
+exit:
+  flat_minutes_before_close: 3   # 15:57 ET on a normal day
+  # CHOICE: 1R is risk_atr_multiple x ATR14 at the signal. 4R mirrors the options
+  # rule of +100% against a -25% stop. Fixed before any real data was seen.
+  take_profit_r: 4.0
+
+options:                     # milestone 6
+  take_profit: 1.00          # CHOICE: sell when the premium has doubled
+  contract_fee_per_side: 0.0            # Webull US, as stated by the user
+  pass_through_fee_per_contract: 0.045  # exchange and clearing fees, from a third-party guide
+
+account:                     # one separate account per symbol, one position at a time in each
+  starting_capital: 25000
+  risk_fraction: 0.005
+  risk_atr_multiple: 1.5
+  max_notional_multiple: 1.0
+
+costs:
+  commission_per_share: 0.0  # Webull US, as stated by the user
+  sell_fee_bps: 0.3          # CHOICE: allowance for US regulatory fees on sales, not yet confirmed
+  slippage_per_share_per_side: 0.01
+  # CHOICE: stocks pay whichever is larger, 1 cent or this share of the price.
+  # A flat cent is far too cheap for a stock trading at $1,000 or more.
+  stock_slippage_floor_bps: 1.0
+
+decision_rule:               # fixed in advance; do not edit after seeing results
+  min_expectancy_ci_lower: 0.0
+  min_profit_factor: 1.2
+  min_random_entry_percentile: 95
+  profitable_at_cost_multiple: 2.0
+  min_trades: 100

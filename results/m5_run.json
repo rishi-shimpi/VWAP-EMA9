@@ -1,0 +1,27 @@
+{
+ "started": "2026-12-25T14:44:44+00:00",
+ "period": [
+  "2023-09-07",
+  "2026-12-24"
+ ],
+ "symbols": [
+  "SPY",
+  "QQQ",
+  "NVDA",
+  "TSLA",
+  "AAPL",
+  "AMZN",
+  "MSFT",
+  "INTC",
+  "MU",
+  "META",
+  "AMD",
+  "ORCL",
+  "TSM",
+  "PLTR",
+  "MRVL",
+  "QCOM",
+  "CRM",
+  "PG"
+ ]
+}
