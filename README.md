@@ -4,7 +4,7 @@ Backtest of a 9 EMA / VWAP cross on 3-minute bars. Research only: it places no o
 It covers SPY, QQQ and 20 large caps: 19 tech-centred stocks with high options volume, plus PG.
 The full spec is in [BRIEF.md](BRIEF.md). Later decisions are in [CLAUDE.md](CLAUDE.md).
 
-**Verdict: no demonstrated edge** on SPY, QQQ or the stock group. Milestone 5 of 7 is done.
+**Verdict: no demonstrated edge** on SPY, QQQ or the stock group. Start with the [final report](results/report.md).
 
 - **Locked period** (7 September 2023 to 24 December 2026, run once): variant A, entering on the cross, returned -10.1% on SPY, -13.2% on QQQ and -38.8% on the stock group after costs. See [results/m5_out_of_sample.md](results/m5_out_of_sample.md).
 - **Development period** (January 2016 to 6 September 2023): it lost money on all three, and so did all 64 other settings tried. See [results/m4_robustness.md](results/m4_robustness.md) and [results/m3_in_sample.md](results/m3_in_sample.md).
@@ -34,5 +34,6 @@ The full spec is in [BRIEF.md](BRIEF.md). Later decisions are in [CLAUDE.md](CLA
     .venv/bin/python scripts/timeframes.py
     .venv/bin/python scripts/options_modelled.py  # about 3.5 minutes; needs VIX, VIX9D and VXN history from Cboe in data/raw/cboe
     .venv/bin/python scripts/account_50k.py       # resizes saved trades
+    .venv/bin/python scripts/plot_account.py
 
 Market data is not included in this repository. Research and education only, not investment advice.
